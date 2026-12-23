@@ -5,7 +5,7 @@ campaignTrail_temp.election_json = [
         "fields": {
             "year": 2011,
             "summary": "<p>Lee Hsien Loong's first full term as Prime Minister has been a mixed bag of sweeping change and large challenges. While his premiership has pursued urban renewal, large-scale infrastructure projects and a decent amount of social reform, the effects of the Great Recession and a staunch pro-immigration policy has stressed public infrastructure and inflamed anxieties among locals.</p> <p>Will the PAP be able to retain their supermajority? Will the Worker's Party pull off an upset and win a Group Representation Constituency (GRC) for the opposition for the first time since the scheme's creation in 1988? Will the SDA be able to stave off total irrelavance?</p>",
-            "image_url": "https://i.imgur.com/qdJZNhc.jpeg",
+            "image_url": "<https://file.garden/ahQjEkNAD3B-mQv2/SG%202011/2011StartingGIF-ezgif.com-optimize.gif>",
             "winning_electoral_vote_number": 44,
             "advisor_url": "https://i.imgur.com/qKvTEJw.jpeg",
             "recommended_reading": "<h4>Links</h4><a href=\"http://www.digitalhistory.uh.edu/disp_textbook.cfm?smtID=2&psid=3377\" target=”_blank”>Digital History - The Disputed Election of 2000</a></br><a href=\"http://www.pbs.org/wnet/supremecourt/future/landmark_bush.html\" target=”_blank”><em>Bush v. Gore</em></a></br><a href=\"http://www.vanityfair.com/news/2004/10/florida-election-2000\" target=”_blank”>The Path to Florida</a></br><a href=\"https://web.archive.org/web/20110510064656/http://www.ge.sg/stories/elections2/view/1081845/1/GE-Aljunied-win-a-political-landmark-says-WPs-Low\" target=”_blank”>GE: Aljunied win a political landmark, says WP's Low</a>",
