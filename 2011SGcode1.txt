@@ -343,7 +343,7 @@ campaignTrail_temp.candidate_json = [
             "election": 9,
             "party": "Centre",
             "state": "The Opposition",
-            "priority": 3,
+            "priority": 4,
             "description": "<span id=\"screen9\"><p><p><div style='overflow-y:scroll;height:200px;'>The Singapore Democratic Alliance is facing a near fatal existential crisis. Plagued by factional infighting, including the shocking and bitter exit of the National Solidarity Party in 2007 as well growing tensions with coalition founder Chiam See Tong, the SDA has to fight hard to maintain its relavance to keep its multi party coalition afloat.</div></p></p><br><br><button onclick=\"next7()\">Election Strategy Briefing</button><br></span><span id=\"screen10\" style=\"display: none;\"><p><div style='overflow-y:scroll;height:200px;'><p>The SDP enters the election with its efforts having largely been concentrated in two areas - Bukit Batok and Bukit Panjang. However, with the dissolution of Bukit Batok into Jurong East-Bukit Batok GRC, the party is now facing significant constraints. Any contest in Jurong East-Bukit Batok GRC would almost certainly lead to a loss, and is probably a trap that the PAP has set for Chee Soon Juan.<p>In Bukit Panjang, the SDP has been working the ground, with medical expert and candidate Paul Tambyah being out and about in the constituency. Tambyah is less aggressive than Chee and appears to be a more academic figure in the party. While narrowly favored to win, Tambyah does face a formidable opponent in PAP incumbent MP Liang Eng Hwa, who despite a cancer prognosis has still worked extremely hard in the constituency. The PAP-run town council has also spent a lot of funds on building infrastructure such as sheltered walkways in Bukit Panjang, which will affect the seat.<p>Much of the North and West of the Singaporean map appears to be in the hands of the SDP to contest - even smaller opposition parties are expected to back down should the SDP contest anywhere. But the grounds of Sembawang GRC, Sembawang West SMC, Bukit Panjang SMC and Marsiling-Yew Tee GRC are all the SDP has walked for the past 5 years. The party is controversial, and Chee’s personality is still unpopular among many older voters who remember the younger and more aggressive Chee. The SDP must figure out how to improve its overall brand and tread carefully if it wants to win anything in what appears to be its last chance.</p></div><br><button onclick=\"back2()()\">Back</button></p></span>",
             "color_hex": "#00C100",
             "secondary_color_hex": "#A1FFA1",
@@ -403,75 +403,7 @@ campaignTrail_temp.candidate_json = [
             "running_mate": true
         }
     },
-    {
-        "model": "campaign_trail.candidate",
-        "pk": 82,
-        "fields": {
-            "first_name": "John",
-            "last_name": "Danforth",
-            "election": 9,
-            "party": "Republican",
-            "state": "Missouri",
-            "priority": 6,
-            "description": "''",
-            "color_hex": "#FF0000",
-            "secondary_color_hex": "#FFA0A0",
-            "is_active": 0,
-            "image_url": "https://www.jetsimon.com/public/static/images/john-danforth-2000.jpg",
-            "electoral_victory_message": "''",
-            "electoral_loss_message": "''",
-            "no_electoral_majority_message": "''",
-            "description_as_running_mate": "<p>John Danforth served four terms as Senator from Missouri. He has broad experience in government, and as a moderate Republican would reinforce Bush's claim to be a uniter. Danforth also has close relationships with conservative stalwarts such as Kit Bond, Clarence Thomas, and John Ashcroft, and would not arouse undue suspicion from the conservative wing of the party. Winning Missouri back would be a key piece of any Republican victory in 2000.</p>",
-            "candidate_score": 0,
-            "running_mate": true
-        }
-    },
-    {
-        "model": "campaign_trail.candidate",
-        "pk": 83,
-        "fields": {
-            "first_name": "Tom",
-            "last_name": "Ridge",
-            "election": 9,
-            "party": "Republican",
-            "state": "Pennsylvania",
-            "priority": 7,
-            "description": "''",
-            "color_hex": "#FF0000",
-            "secondary_color_hex": "#FFA0A0",
-            "is_active": 0,
-            "image_url": "https://www.jetsimon.com/public/static/images/tom-ridge-2000.jpg",
-            "electoral_victory_message": "''",
-            "electoral_loss_message": "''",
-            "no_electoral_majority_message": "''",
-            "description_as_running_mate": "<p>Tom Ridge is the popular Governor of a large swing state. Pennsylvania's 23 electoral votes would almost ensure a Bush victory if Ridge could deliver them. He has a reputation as an able administrator and has been very tough on crime. However, he has also been pro-choice for his entire career, and his selection as running mate could cause issues with the Republican base in other regions.</p>",
-            "candidate_score": 0,
-            "running_mate": true
-        }
-    },
-    {
-        "model": "campaign_trail.candidate",
-        "pk": 84,
-        "fields": {
-            "first_name": "Colin",
-            "last_name": "Powell",
-            "election": 9,
-            "party": "Republican",
-            "state": "Virginia",
-            "priority": 8,
-            "description": "''",
-            "color_hex": "#FF0000",
-            "secondary_color_hex": "#FFA0A0",
-            "is_active": 0,
-            "image_url": "https://www.jetsimon.com/public/static/images/colin-powell-2000.jpg",
-            "electoral_victory_message": "''",
-            "electoral_loss_message": "''",
-            "no_electoral_majority_message": "''",
-            "description_as_running_mate": "<p>Colin Powell is a moderate Republican and a key general from the Desert Storm campaign. He enjoys high personal popularity among the American electorate. He would be the first African-American to be a running mate for a major party. It will take some strong inducements to get Powell to run, however. He has repeatedly stated that he is not seeking the role, but perhaps you could persuade him by taking a moderate position on the social issues of the day.</p>",
-            "candidate_score": 0,
-            "running_mate": true
-        }
-    },
+
     {
         "model": "campaign_trail.candidate",
         "pk": 85,
@@ -514,52 +446,6 @@ campaignTrail_temp.candidate_json = [
             "electoral_loss_message": "''",
             "no_electoral_majority_message": "''",
             "description_as_running_mate": "",
-            "candidate_score": 0,
-            "running_mate": true
-        }
-    },
-    {
-        "model": "campaign_trail.candidate",
-        "pk": 87,
-        "fields": {
-            "first_name": "John",
-            "last_name": "Kerry",
-            "election": 9,
-            "party": "Democrat",
-            "state": "Massachusetts",
-            "priority": 11,
-            "description": "''",
-            "color_hex": "#0000FF",
-            "secondary_color_hex": "#90C0FF",
-            "is_active": 0,
-            "image_url": "https://www.jetsimon.com/public/static/images/john-kerry-2000.jpg",
-            "electoral_victory_message": "''",
-            "electoral_loss_message": "''",
-            "no_electoral_majority_message": "''",
-            "description_as_running_mate": "<p>John Kerry is a Senator from Massachusetts. He gained prominence in his youth as a Vietnam Veteran Against the War. He also won a Silver Star in that war. He is a solid liberal on the political spectrum. His home state is strongly Democratic, but his views may help the Democrats reduce the loss of support to Ralph Nader. He can also be helpful in New Hampshire.</p>",
-            "candidate_score": 0,
-            "running_mate": true
-        }
-    },
-    {
-        "model": "campaign_trail.candidate",
-        "pk": 88,
-        "fields": {
-            "first_name": "Evan",
-            "last_name": "Bayh",
-            "election": 9,
-            "party": "Democrat",
-            "state": "Indiana",
-            "priority": 12,
-            "description": "''",
-            "color_hex": "#0000FF",
-            "secondary_color_hex": "#90C0FF",
-            "is_active": 0,
-            "image_url": "https://www.jetsimon.com/public/static/images/evan-bayh-2000.jpg",
-            "electoral_victory_message": "''",
-            "electoral_loss_message": "''",
-            "no_electoral_majority_message": "''",
-            "description_as_running_mate": "<p>Evan Bayh is a Senator from Indiana and a former Governor. He is broadly popular in that state and is a leader of the moderate wing of the Democrats. This could help the Democrats compete in the Midwest and South, but it could also alienate the left-wing of the party and drive additional support to Ralph Nader's bid.</p>",
             "candidate_score": 0,
             "running_mate": true
         }
@@ -619,7 +505,7 @@ campaignTrail_temp.candidate_json = [
             "election": 9,
             "party": "",
             "state": "",
-            "priority": 1,
+            "priority": 3,
             "description": "",
             "color_hex": "#fb00ff",
             "secondary_color_hex": "#fcccff",
@@ -642,7 +528,7 @@ campaignTrail_temp.candidate_json = [
             "election": 9,
             "party": "",
             "state": "",
-            "priority": 1,
+            "priority": 5,
             "description": "",
             "color_hex": "#7a0000",
             "secondary_color_hex": "#c44545",
@@ -665,7 +551,7 @@ campaignTrail_temp.candidate_json = [
             "election": 9,
             "party": "",
             "state": "",
-            "priority": 1,
+            "priority": 6,
             "description": "",
             "color_hex": "#fff700",
             "secondary_color_hex": "#fff0a3",
@@ -4844,4 +4730,160 @@ applyGlobalStyles(css, 'mod-style');
   };
 })();
 
+HistHexcolour=[
+  "#D7445A",
+  "#499DD5",
+  "#A83A31",
+  "#CC5D3A",
+  "#C769A6",
+  "#96AAF1",
+  "#97A3AD",
+  "#96C082",
+  "#A57A42",
+  "#75C1C7",
+  "#5D6464",
+  "#F58240",
+];
+HistName = [" People's Action Party", " Workers' Party", " National Solidarity Party", " Singapore Democratic Party", " Reform Party", " Singapore People's Party", " Singapore Democratic Alliance"];
+
+HistEV = ["81", "6 + 2 NCMP", "0", "0", "0", "0 + 1 NCMP", "0"];
+
+HistPV = ["1,212,154", "258,510", "242,682", "97,369", "86,294", "62,639", "55,988"];
+
+HistPVP = ["60.14%", "12.83%", "12.04%", "4.83%", "4.28%", "3.11%", "2.78%"];
+
+
+// This lets you switch between other mods more easily
+// From Little Big Man, in which itself was based off a version from the Netherlands mod series 
+(function () {
+  'use strict';
+
+  const CONFIG = {
+    startButtonId: 'game_start',
+    electionSelectQuery: 'select[name="election_id"]',
+    containerId: 'game_window',
+    baseUrl: 'https://campaigntrailshowcase.com/campaign-trail/',
+    modsToAdd: [
+	  { value: '2025', text: '2025 - Singapore', modName: '2025 Singapore' },
+
+    ],
+  };
+
+  // state tracking to ensure we don't spam the auto-start click
+  let hasAutoStarted = false;
+
+  function modifyElectionSelect(selectEl) {
+    if (selectEl.dataset.modifiedByScript) return;
+
+    // reverse to prepend
+    [...CONFIG.modsToAdd].reverse().forEach(mod => {
+      const option = document.createElement('option');
+      option.value = mod.value;
+      option.textContent = mod.text;
+      selectEl.prepend(option);
+    });
+
+    selectEl.addEventListener('change', (event) => {
+      const selectedValue = event.target.value;
+      const targetMod = CONFIG.modsToAdd.find(mod => mod.value === selectedValue);
+
+      if (targetMod) {
+        const redirectUrl = new URL(CONFIG.baseUrl);
+        redirectUrl.searchParams.set('modName', targetMod.modName);
+
+        // converts form-encoded '+' spaces to '%20' so they display cleanly as spaces in the browser address bar
+        const cleanUrl = redirectUrl.toString().replace(/\+/g, '%20');
+        window.location.href = cleanUrl;
+      }
+    });
+
+    selectEl.dataset.modifiedByScript = 'true';
+  }
+
+  function attemptAutoStart() {
+    if (hasAutoStarted || window.campaignTrailEnhanced) return;
+
+    const urlParams = new URLSearchParams(window.location.search);
+    // checks if 'modName' is in the URL to trigger the click
+    if (urlParams.has('modName')) {
+      const startButton = document.getElementById(CONFIG.startButtonId);
+      if (startButton) {
+        window.campaignTrailEnhanced = true;
+        hasAutoStarted = true;
+        startButton.click();
+      }
+    }
+  }
+
+  function onDomChange() {
+    // try to modify the select box
+    const selectEl = document.querySelector(CONFIG.electionSelectQuery);
+    if (selectEl) {
+      modifyElectionSelect(selectEl);
+    }
+
+    attemptAutoStart();
+  }
+
+  window.modifyElectionSelect = modifyElectionSelect;
+})();
+
+// This is a catch-all mutation observer so that
+// we keep one having them all run at once
+(function() {
+    'use strict';
+
+    if (window.glorble) {
+        window.glorble.disconnect();
+    }
+
+	window.glorbleTasks = [];
+
+	const initialTasks = () => {
+        // voting method selector
+        const gameTypeSelect = document.getElementById("game_type_id");
+		if (gameTypeSelect && !gameTypeSelect.dataset.enhanced && typeof window.modifySelector === 'function') {
+            window.modifySelector();
+        }
+
+		if (document.getElementById("difficulty_level")) {
+			if (typeof window.manageQuestionSelector === 'function') window.manageQuestionSelector(); // question count selector
+			if (typeof window.manageModOptions === 'function') window.manageModOptions();             // mod settings
+		}
+
+		// candidate blocking
+		if (window.tctAutoStart?.tick) {
+			window.tctAutoStart.tick();
+		}
+
+        // mod switcher
+        const electionSelect = document.querySelector('select[name="election_id"]');
+        if (electionSelect && !electionSelect.dataset.modifiedByScript && typeof window.modifyElectionSelect === 'function') {
+            window.modifyElectionSelect(electionSelect);
+        }
+    };
+
+	window.glorbleTasks.push(initialTasks);
+
+	const handleMutations = (mutationsList) => {
+        if (!window.glorbleTasks) return;
+
+        for (let i = 0; i < window.glorbleTasks.length; i++) {
+            try {
+                window.glorbleTasks[i]();
+            } catch (e) {
+                console.error("Zoinks! Error in glorble task:", e);
+            }
+        }
+    };
+
+    const targetNode = document.getElementById("game_window");
+    const config = { childList: true, subtree: true };
+
+    window.glorble = new MutationObserver(handleMutations);
+    window.glorble.observe(targetNode, config);
+
+    handleMutations();
+    //console.log("glorble...");
+})();
 //#endcode
