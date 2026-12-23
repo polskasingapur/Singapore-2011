@@ -2286,7 +2286,7 @@ applyGlobalStyles(css, 'mod-style');
     { title: "つるぺったん (Tsurupettan)", artist: "Silver Forest", coverLink: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCS5AGdTY5IHpCqjnOGeU6GMLl2qewfy5Zy48PylS2rg&s=10", videoIds: ["xX050NcDNAU"] },
     { title: "Caramelldansen", artist: "Caramell/Caramella Girls", coverLink: "https://upload.wikimedia.org/wikipedia/en/7/7c/Caramelldansen.jpg", videoIds: ["6-8E4Nirh9s"] },
     { title: "Ievan Polkka", artist: "Hatsune Miku", coverLink: "https://static.wikia.nocookie.net/vocaloid/images/d/d9/Games_-_Project_DIVA_Arcade_-_Ievan_Polkka.png", videoIds: ["6qmUTclZhUo"] },
-    { title: "PoPiPo (ぽっぴっぽー)", artist: "LamazeP", coverLink: "https://static.wikia.nocookie.net/project-diva/images/a/ad/Po_Pi_Po_illustration.jpg", videoIds: ["mco3UX9SqDA"] },
+    { title: "PoPiPo (ぽっぴっぽー)", artist: "LamazeP", coverLink: "https://static.wikia.nocookie.net/project-diva/images/a/ad/Po_Pi_Po_illustration.jpg", videoIds: ["TNf3GPizM58"] },
     { title: "Night of Nights", artist: "COOL&CREATE, ZUN", coverLink: "https://i.ytimg.com/vi/vS_a8Edde8k/hqdefault.jpg", videoIds: ["vS_a8Edde8k"] },
     { title: "World is Mine", artist: "ryo", coverLink: "https://upload.wikimedia.org/wikipedia/en/d/d8/Supercell_album_cover.jpg", videoIds: ["qrwVthk38b0"] },
     { title: "Capirinha (Speedycake Remix)", artist: "Carinho", coverLink: "https://i1.sndcdn.com/artworks-7u9XhDj2ykFqlte3-yVB1Tw-t500x500.jpg", videoIds: ["wineamMGByc"] },
