@@ -437,7 +437,7 @@ campaignTrail_temp.candidate_json = [
             "party": "",
             "state": "",
             "priority": 10,
-            "description": "<p><b>Chiam See Tong</b> is one of the most highly respected figures within the Opposition. Starting as an Independent in Cairnhill in 1976, he later made his political debut in Potong Pasir in 1979 before forming the Singapore Democratic Party in 1980, leading to him winning Potong Pasir in 1984. However tensions within the SDP later saw him resigning the leadership in 1993 and later leaving the SDP for the Singapore Peoples’ Party altogether in 1996. He would later become the founder of the Singapore Democratic Alliance in 2001.</p> <p>However, it seems that history may repeat itself as growing tensions within the SDA between Chiam and the SDA’s governing council may cause him to leave another political organisation he founded. If the SDA is to survive into 2011 and beyond, he will have to find a way to patch up differences within the Alliance, especially with his protege Desmond Lim.</p>",
+            "description": "",
             "color_hex": "#0000FF",
             "secondary_color_hex": "#90C0FF",
             "is_active": 0,
@@ -445,7 +445,7 @@ campaignTrail_temp.candidate_json = [
             "electoral_victory_message": "''",
             "electoral_loss_message": "''",
             "no_electoral_majority_message": "''",
-            "description_as_running_mate": "",
+            "description_as_running_mate": "<p><b>Chiam See Tong</b> is one of the most highly respected figures within the Opposition. Starting as an Independent in Cairnhill in 1976, he later made his political debut in Potong Pasir in 1979 before forming the Singapore Democratic Party in 1980, leading to him winning Potong Pasir in 1984. However tensions within the SDP later saw him resigning the leadership in 1993 and later leaving the SDP for the Singapore Peoples’ Party altogether in 1996. He would later become the founder of the Singapore Democratic Alliance in 2001.</p> <p>However, it seems that history may repeat itself as growing tensions within the SDA between Chiam and the SDA’s governing council may cause him to leave another political organisation he founded. If the SDA is to survive into 2011 and beyond, he will have to find a way to patch up differences within the Alliance, especially with his protege Desmond Lim.</p>",
             "candidate_score": 0,
             "running_mate": true
         }
